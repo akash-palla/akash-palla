@@ -1,6 +1,6 @@
 # Akash Palla
 
-Detection engineer at **Trellix** working on EDR content QA, MITRE ATT&CK coverage automation, and Python tooling for release-cycle rule validation.
+Threat Research and EDR Technical Apprentice at **Trellix** working on EDR content QA, MITRE ATT&CK coverage automation, and Python tooling for release-cycle rule validation.
 
 I care about detection engineering as a QA discipline — every rule should have a test that proves it fires when it should, and stays silent when it shouldn't.
 
